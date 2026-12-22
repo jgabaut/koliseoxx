@@ -1,0 +1,3 @@
+[submodule "koliseo"]
+	path = koliseo
+	url = https://github.com/jgabaut/koliseo
